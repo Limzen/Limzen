@@ -1,17 +1,17 @@
 {
   "username": "Limzen",
-  "generated_at": "2026-12-12T22:10:19Z",
+  "generated_at": "2026-12-13T21:34:55Z",
   "range": {
-    "start": "2025-12-07",
-    "end": "2026-12-12"
+    "start": "2025-12-14",
+    "end": "2026-12-13"
   },
-  "total_contributions": 5225,
-  "active_days": 324,
+  "total_contributions": 5127,
+  "active_days": 318,
   "avg_per_active_day": 16.1,
   "current_streak": {
-    "length": 4,
+    "length": 5,
     "start": "2026-12-08",
-    "end": "2026-12-11"
+    "end": "2026-12-12"
   },
   "longest_streak": {
     "length": 32,
@@ -25,7 +25,7 @@
   "monthly": [
     {
       "month": "2025-12",
-      "total": 346
+      "total": 247
     },
     {
       "month": "2026-01",
@@ -73,45 +73,10 @@
     },
     {
       "month": "2026-12",
-      "total": 17
+      "total": 18
     }
   ],
   "days": [
-    {
-      "date": "2025-12-07",
-      "count": 3,
-      "level": 1
-    },
-    {
-      "date": "2025-12-08",
-      "count": 25,
-      "level": 3
-    },
-    {
-      "date": "2025-12-09",
-      "count": 23,
-      "level": 3
-    },
-    {
-      "date": "2025-12-10",
-      "count": 16,
-      "level": 2
-    },
-    {
-      "date": "2025-12-11",
-      "count": 14,
-      "level": 2
-    },
-    {
-      "date": "2025-12-12",
-      "count": 16,
-      "level": 2
-    },
-    {
-      "date": "2025-12-13",
-      "count": 2,
-      "level": 1
-    },
     {
       "date": "2025-12-14",
       "count": 0,
@@ -1929,6 +1894,11 @@
     },
     {
       "date": "2026-12-12",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-13",
       "count": 0,
       "level": 0
     }
